@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Project Detail | All In One Services</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            display: inline-block;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            white-space: nowrap;
+            direction: ltr;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B58863",
+                        "background-dark": "#102C3A",
+                        "design-dark": "#161616",
+                        "design-beige": "#D3C3B9"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            opacity: 0;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+    <script src="data.js"></script>
+</head>
+
+<body class="bg-[#102C3A] text-slate-100 antialiased font-display">
+    <header
+        class="fixed top-0 z-50 w-full border-b border-[#B58863]/10 bg-[#102C3A]/90 backdrop-blur-lg px-6 lg:px-20 py-4">
+        <div class="mx-auto flex max-w-7xl items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div
+                    class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58863] text-[#161616] transition-transform group-hover:scale-110">
+                    <span class="material-symbols-outlined text-2xl">bolt</span>
+                </div>
+                <div class="flex flex-col">
+                    <h2 class="text-xl font-black tracking-widest text-white uppercase italic leading-none">All In One
+                    </h2>
+                    <span class="text-[10px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="index.html">Home</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="services.html">Services</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="about.html">About</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="contact.html">Contact</a>
+            </nav>
+            <a href="book.html"
+                class="px-6 py-2.5 bg-[#B58863] text-[#161616] font-bold text-sm rounded-full hover:bg-opacity-90 transition-all">Book
+                Now</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 px-6 max-w-7xl mx-auto">
+        <div id="loading" class="text-center py-20">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-[#B58863] mx-auto"></div>
+        </div>
+
+        <div id="content" class="hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-24">
+                <div class="lg:col-span-8">
+                    <div class="mb-6 flex items-center gap-4">
+                        <span id="project-category"
+                            class="px-4 py-1.5 rounded-full border border-[#B58863]/30 bg-[#B58863]/10 text-xs font-bold uppercase tracking-widest text-[#B58863]"></span>
+                        <span id="project-service" class="text-slate-400 text-sm italic"></span>
+                    </div>
+                    <h1 id="project-title" class="text-5xl md:text-7xl font-black text-white mb-8 leading-tight"></h1>
+                    <p id="project-desc" class="text-xl text-[#D3C3B9] leading-relaxed mb-10 font-light"></p>
+
+                    <div class="rounded-3xl overflow-hidden mb-12 shadow-2xl border border-white/5">
+                        <img id="project-main-image" src="" alt="" class="w-full h-auto object-cover" />
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+                            <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[#B58863]">task_alt</span> Problem Solved
+                            </h3>
+                            <p id="project-problem" class="text-[#D3C3B9] text-sm leading-relaxed font-light"></p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+                            <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[#B58863]">trending_up</span> Client Benefits
+                            </h3>
+                            <p id="project-benefits" class="text-[#D3C3B9] text-sm leading-relaxed font-light"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 lg:pt-24">
+                    <div
+                        class="sticky top-40 bg-[#161616]/50 border border-[#B58863]/10 p-10 rounded-3xl backdrop-blur-xl">
+                        <h3 class="text-xl font-bold text-white mb-6">Execution Summary</h3>
+                        <p id="project-explanation" class="text-[#D3C3B9] leading-relaxed mb-8 font-light"></p>
+                        <a href="book.html"
+                            class="w-full inline-flex items-center justify-center px-8 py-4 bg-[#B58863] text-[#161616] font-black rounded-full hover:scale-105 transition-transform uppercase tracking-widest text-xs shadow-lg shadow-[#B58863]/20">
+                            Start Your Journey
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#102C3A]/90 border-t border-[#B58863]/10 py-16 px-6 md:px-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div class="max-w-xs">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="flex items-center justify-center size-8 rounded-lg bg-[#B58863]">
+                        <span class="material-symbols-outlined text-[#161616] text-lg">bolt</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <h2 class="text-sm font-black tracking-widest text-white uppercase italic leading-none">All In
+                            One</h2>
+                        <span class="text-[8px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                    </div>
+                </div>
+                <p class="text-[#A79E9C] text-sm leading-relaxed">Precision-engineered digital solutions for brands that
+                    demand excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                const projectId = urlParams.get('project') || urlParams.get('id');
+
+                if (!window.SITE_DATA) {
+                    console.error('SITE_DATA is not defined!');
+                    return;
+                }
+
+                const project = SITE_DATA.projects.find(p => p.id === projectId);
+
+                if (project) {
+                    document.getElementById('project-title').textContent = project.title;
+                    document.getElementById('project-category').textContent = project.category;
+                    document.getElementById('project-service').textContent = `Full Service: ${project.service}`;
+                    document.getElementById('project-desc').textContent = project.description;
+                    document.getElementById('project-explanation').textContent = project.explanation;
+                    document.getElementById('project-problem').textContent = project.problemSolved || 'Successfully addressed client operational bottlenecks.';
+                    document.getElementById('project-benefits').textContent = project.clientBenefits || 'Significant improvement in brand perception and user engagement.';
+
+                    if (project.images && project.images.length > 0) {
+                        document.getElementById('project-main-image').src = project.images[0];
+                        document.getElementById('project-main-image').alt = project.title;
+                    }
+
+                    document.getElementById('loading').classList.add('hidden');
+                    document.getElementById('content').classList.remove('hidden');
+                } else {
+                    console.warn('Project not found:', projectId);
+                    window.location.href = 'portfolio.html';
+                }
+            } catch (err) {
+                console.error('Error rendering project detail:', err);
+                document.getElementById('loading').innerHTML = `<p class="text-red-400 text-center py-20">Error loading project: ${err.message}</p>`;
+            }
+        });
+    </script>
+</body>
+
+</html>

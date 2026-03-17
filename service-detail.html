@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Service Detail | All In One Services</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            display: inline-block;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            white-space: nowrap;
+            direction: ltr;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B58863",
+                        "background-dark": "#102C3A",
+                        "design-dark": "#161616",
+                        "design-beige": "#D3C3B9"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            opacity: 0;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+    <script src="data.js"></script>
+</head>
+
+<body class="bg-[#102C3A] text-slate-100 antialiased font-display">
+    <header
+        class="fixed top-0 z-50 w-full border-b border-[#B58863]/10 bg-[#102C3A]/90 backdrop-blur-lg px-6 lg:px-20 py-4">
+        <div class="mx-auto flex max-w-7xl items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div
+                    class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58863] text-[#161616] transition-transform group-hover:scale-110">
+                    <span class="material-symbols-outlined text-2xl">bolt</span>
+                </div>
+                <div class="flex flex-col">
+                    <h2 class="text-xl font-black tracking-widest text-white uppercase italic leading-none">All In One
+                    </h2>
+                    <span class="text-[10px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="index.html">Home</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="services.html">Services</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="about.html">About</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="contact.html">Contact</a>
+            </nav>
+            <a href="book.html"
+                class="px-6 py-2.5 bg-[#B58863] text-[#161616] font-bold text-sm rounded-full hover:bg-opacity-90 transition-all">Book
+                Now</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 px-6 max-w-7xl mx-auto">
+        <div id="loading" class="text-center py-20">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-[#B58863] mx-auto"></div>
+            <p class="mt-4 text-[#D3C3B9]">Loading service details...</p>
+        </div>
+
+        <div id="content" class="hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+                <div>
+                    <div
+                        class="mb-6 inline-flex items-center rounded-full border border-[#B58863]/30 bg-[#B58863]/10 px-4 py-1.5">
+                        <span id="service-category"
+                            class="text-xs font-bold uppercase tracking-widest text-[#B58863]">Expert Solution</span>
+                    </div>
+                    <h1 id="service-title" class="text-5xl md:text-7xl font-black text-white mb-8 leading-tight"></h1>
+                    <p id="service-desc" class="text-xl text-[#D3C3B9] leading-relaxed mb-10 font-light"></p>
+                    <a id="book-link" href="#"
+                        class="inline-flex items-center px-10 py-4 bg-[#B58863] text-[#161616] font-black rounded-full hover:scale-105 transition-transform uppercase tracking-widest text-sm shadow-xl shadow-[#B58863]/20">
+                        Book This Service
+                    </a>
+                </div>
+                <div class="rounded-3xl overflow-hidden border border-[#B58863]/10 shadow-2xl relative group">
+                    <img id="service-image" src="" alt=""
+                        class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#102C3A] to-transparent opacity-60"></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-24">
+                <div
+                    class="bg-[#102C3A]/40 border border-[#B58863]/10 p-10 rounded-3xl backdrop-blur-xl text-center md:text-left">
+                    <h3 class="text-xl font-bold text-white mb-6">Key Benefits</h3>
+                    <ul id="service-benefits" class="space-y-4 text-[#D3C3B9]"></ul>
+                </div>
+                <div
+                    class="bg-[#102C3A]/40 border border-[#B58863]/10 p-10 rounded-3xl backdrop-blur-xl text-center md:text-left">
+                    <h3 class="text-xl font-bold text-white mb-6">Why Choose Us?</h3>
+                    <p id="service-why" class="text-[#D3C3B9] leading-relaxed"></p>
+                </div>
+                <div
+                    class="bg-[#102C3A]/40 border border-[#B58863]/10 p-10 rounded-3xl backdrop-blur-xl text-center md:text-left">
+                    <h3 class="text-xl font-bold text-white mb-6">Expected Results</h3>
+                    <p id="service-results" class="text-[#D3C3B9] leading-relaxed"></p>
+                </div>
+                <div
+                    class="bg-[#102C3A]/40 border border-[#B58863]/10 p-10 rounded-3xl backdrop-blur-xl text-center md:text-left">
+                    <h3 class="text-xl font-bold text-white mb-6">Problem We Solve</h3>
+                    <p id="service-problem" class="text-[#D3C3B9] leading-relaxed"></p>
+                </div>
+                <div class="bg-[#102C3A]/40 border border-[#B58863]/10 p-10 rounded-3xl backdrop-blur-xl lg:col-span-2">
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+                        Why Choose Our Company?
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex items-start gap-4">
+                            <div class="size-10 rounded-lg bg-[#B58863]/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-[#B58863] normal-case"></span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold mb-1">Unmatched Trust</h4>
+                                <p class="text-xs text-[#D3C3B9]">We act as your long-term partners, not just service
+                                    providers.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="size-10 rounded-lg bg-[#B58863]/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-[#B58863] normal-case"></span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold mb-1">Elite Precision</h4>
+                                <p class="text-xs text-[#D3C3B9]">Every pixel and line of code is meticulously crafted
+                                    for excellence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#102C3A]/90 border-t border-[#B58863]/10 py-16 px-6 md:px-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div class="max-w-xs">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="flex items-center justify-center size-8 rounded-lg bg-[#B58863]">
+                        <span class="material-symbols-outlined text-[#161616] text-lg">bolt</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <h2 class="text-sm font-black tracking-widest text-white uppercase italic leading-none">All In
+                            One</h2>
+                        <span class="text-[8px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                    </div>
+                </div>
+                <p class="text-[#A79E9C] text-sm leading-relaxed">Precision-engineered digital solutions for brands that
+                    demand excellence.</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-12">
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Connect</h4>
+                    <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                        <li><a class="hover:text-[#B58863] transition-colors"
+                                href="https://www.facebook.com/profile.php?id=61571233842198"
+                                target="_blank">Facebook</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors"
+                                href="https://www.linkedin.com/in/syed-safil-ab2560342/" target="_blank">LinkedIn</a>
+                        </li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="#">Instagram</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Company</h4>
+                    <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                        <li><a class="hover:text-[#B58863] transition-colors" href="about.html">About Us</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="index.html">Home</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="services.html">Services</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                const serviceId = urlParams.get('service') || urlParams.get('id'); // Fallback to id for old links
+
+                if (!window.SITE_DATA) {
+                    console.error('SITE_DATA is not defined!');
+                    return;
+                }
+
+                const service = SITE_DATA.services.find(s => s.id === serviceId);
+
+                if (service) {
+                    document.getElementById('service-title').textContent = service.title;
+                    document.getElementById('service-desc').textContent = service.description;
+                    document.getElementById('service-why').textContent = service.whyChooseUs;
+                    document.getElementById('service-results').textContent = service.results;
+                    document.getElementById('service-problem').textContent = service.problemSolved || 'Coming soon...';
+                    document.getElementById('service-image').src = service.image;
+                    document.getElementById('service-image').alt = service.title;
+                    document.getElementById('book-link').href = `pricing.html?service=${service.id}`;
+
+                    const benefitsList = document.getElementById('service-benefits');
+                    while (benefitsList.firstChild) benefitsList.removeChild(benefitsList.firstChild);
+                    service.benefits.forEach(benefit => {
+                        const li = document.createElement('li');
+                        li.className = 'flex items-start gap-3';
+                        li.innerHTML = `<span class="material-symbols-outlined text-[#B58863] text-sm mt-1">check_circle</span> <span>${benefit}</span>`;
+                        benefitsList.appendChild(li);
+                    });
+
+                    document.getElementById('loading').classList.add('hidden');
+                    document.getElementById('content').classList.remove('hidden');
+                } else {
+                    console.warn('Service not found:', serviceId);
+                    window.location.href = 'services.html';
+                }
+            } catch (err) {
+                console.error('Error rendering service detail:', err);
+                document.getElementById('loading').innerHTML = `<p class="text-red-400">Error loading service: ${err.message}</p>`;
+            }
+        });
+    </script>
+</body>
+
+</html>

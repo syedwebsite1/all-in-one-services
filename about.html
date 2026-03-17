@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Us | All In One Services</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            display: inline-block;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            white-space: nowrap;
+            direction: ltr;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B58863",
+                        "background-dark": "#102C3A",
+                        "design-grey": "#3D4D55",
+                        "design-light": "#A79E9C",
+                        "design-beige": "#D3C3B9",
+                        "design-dark": "#161616"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined' !important;
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            font-feature-settings: 'liga';
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass-card {
+            background: rgba(182, 139, 99, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(182, 139, 99, 0.1);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #b68b63 0%, #8e6b4a 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Top Navigation Bar -->
+    <header
+        class="fixed top-0 z-50 w-full border-b border-[#B58863]/10 bg-[#102C3A]/90 backdrop-blur-lg px-6 lg:px-20 py-4">
+        <div class="mx-auto flex max-w-7xl items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div
+                        class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58863] text-[#161616] transition-transform group-hover:scale-110">
+                        <span class="material-symbols-outlined text-2xl normal-case">bolt</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <h2 class="text-xl font-black tracking-widest text-white uppercase italic leading-none">All In
+                            One</h2>
+                        <span class="text-[10px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="index.html">Home</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="services.html">Services</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="about.html">About</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                    href="contact.html">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <div class="flex gap-4">
+                    <a class="text-slate-400 hover:text-primary transition-colors"
+                        href="https://www.facebook.com/profile.php?id=61571233842198" target="_blank"><span
+                            class="material-symbols-outlined text-xl">public</span></a>
+                    <a class="text-slate-400 hover:text-primary transition-colors"
+                        href="https://www.linkedin.com/in/syed-safil-ab2560342/" target="_blank"><span
+                            class="material-symbols-outlined text-xl">share</span></a>
+                    <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                            class="material-symbols-outlined text-xl">language</span></a>
+                </div>
+                <a class="hidden sm:inline-flex px-6 py-2.5 bg-[#B58863] text-[#161616] font-bold text-sm rounded-full hover:bg-opacity-90 transition-all"
+                    href="book.html">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[60vh] w-full overflow-hidden px-4 pt-32 pb-10 lg:px-10">
+            <div
+                class="relative h-full w-full overflow-hidden rounded-3xl bg-[#102C3A] shadow-2xl flex flex-col items-center justify-center text-center px-6">
+                <!-- Gradient Overlay -->
+                <div class="absolute inset-0 bg-gradient-to-br from-[#102C3A] via-[#102C3A] to-[#161616] opacity-90">
+                </div>
+                <div
+                    class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(181,136,99,0.1),transparent)]">
+                </div>
+
+                <!-- Content Overlay -->
+                <div class="relative z-20">
+                    <div
+                        class="mb-6 inline-flex items-center rounded-full border border-[#B58863]/30 bg-[#B58863]/10 px-4 py-1.5 backdrop-blur-sm">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#B58863]">Our Story</span>
+                    </div>
+                    <h1 class="max-w-4xl text-5xl font-black leading-[1.1] tracking-tight text-white md:text-7xl mb-6">
+                        Defining the <span class="text-[#B58863] italic">Gold Standard</span>.
+                    </h1>
+                    <p class="mt-4 max-w-2xl text-lg font-light leading-relaxed text-[#D3C3B9]">
+                        We bridge the gap between imagination and reality, providing high-tier digital solutions for
+                        discerning businesses worldwide.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Company Introduction -->
+        <section class="py-24 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <div class="aspect-[4/5] rounded-2xl overflow-hidden border border-primary/20">
+                            <img alt="Sophisticated architectural building" class="w-full h-full object-cover"
+                                data-alt="Architectural detail of a modern high-end skyscraper"
+                                src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" />
+                        </div>
+                        <div class="absolute -bottom-8 -right-8 glass-card p-8 rounded-2xl max-w-xs hidden md:block">
+                            <p class="text-primary text-4xl font-bold mb-1">14+</p>
+                            <p class="text-sm text-slate-400 uppercase tracking-widest font-medium">Years of Unmatched
+                                Excellence</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-8">
+                        <div>
+                            <h2 class="text-3xl font-bold mb-6">Company Introduction</h2>
+                            <p class="text-slate-400 text-lg leading-relaxed mb-6">
+                                Founded on the principles of precision and creativity, <strong>All In One
+                                    Services</strong> has evolved into a multifaceted digital powerhouse. We specialize
+                                in delivering seamless, integrated digital solutions spanning from web design and app
+                                development to digital marketing and AI integrations.
+                            </p>
+                            <p class="text-slate-400 text-lg leading-relaxed">
+                                Our approach is comprehensive. We believe that every project requires a robust strategy,
+                                merging technical prowess with artistic vision to completely transform your modern
+                                business infrastructure.
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-6 pt-6 border-t border-primary/10">
+                            <div>
+                                <h4 class="text-primary font-bold text-xl mb-1">500+</h4>
+                                <p class="text-sm text-slate-500 uppercase tracking-wide">Global Projects</p>
+                            </div>
+                            <div>
+                                <h4 class="text-primary font-bold text-xl mb-1">98%</h4>
+                                <p class="text-sm text-slate-500 uppercase tracking-wide">Client Retention</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Mission & Vision -->
+        <section class="py-24 bg-primary/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="glass-card p-12 rounded-3xl flex flex-col gap-6">
+                        <div
+                            class="w-16 h-16 rounded-2xl gold-gradient flex items-center justify-center text-background-dark">
+                            <span class="material-symbols-outlined text-3xl">target</span>
+                        </div>
+                        <h3 class="text-2xl font-bold tracking-tight">Our Mission</h3>
+                        <p class="text-slate-400 leading-relaxed text-lg">
+                            To empower our clients through uncompromising quality and innovative integration. We strive
+                            to simplify complex operations while maintaining an aura of sophistication in everything we
+                            touch.
+                        </p>
+                    </div>
+                    <div class="glass-card p-12 rounded-3xl flex flex-col gap-6">
+                        <div
+                            class="w-16 h-16 rounded-2xl border border-primary flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined text-3xl">visibility</span>
+                        </div>
+                        <h3 class="text-2xl font-bold tracking-tight">Our Vision</h3>
+                        <p class="text-slate-400 leading-relaxed text-lg">
+                            To be the premier architect of success in the professional services landscape, setting new
+                            global benchmarks for luxury, efficiency, and multi-service excellence.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Expertise Section -->
+        <section class="py-24 px-6 overflow-hidden">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="text-4xl md:text-5xl font-black mb-4">Core Expertise</h2>
+                    <p class="text-slate-400 max-w-2xl mx-auto">Diverse capabilities. Singular focus on quality.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Expertise 1 -->
+                        </div>
+                        <div class="p-8">
+                            <h4 class="text-xl font-bold mb-3 text-primary">Strategic Consulting</h4>
+                            <p class="text-sm text-slate-400 leading-relaxed">High-level advisory services focused on
+                                organizational growth and market dominance.</p>
+                        </div>
+                    </div>
+                    <!-- Expertise 2 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-slate-900 border border-primary/10 p-1">
+                        <div class="h-64 overflow-hidden rounded-xl">
+                            <img alt="Luxury facility management"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Polished marble floors in a corporate lobby"
+                                src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" />
+                        </div>
+                        <div class="p-8">
+                            <h4 class="text-xl font-bold mb-3 text-primary">Asset Management</h4>
+                            <p class="text-sm text-slate-400 leading-relaxed">Comprehensive oversight of premium
+                                physical and digital assets for maximum longevity.</p>
+                        </div>
+                    </div>
+                    <!-- Expertise 3 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-slate-900 border border-primary/10 p-1">
+                        <div class="h-64 overflow-hidden rounded-xl">
+                            <img alt="Technology integration"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Abstract glowing network of data and lights"
+                                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800" />
+                        </div>
+                        <div class="p-8">
+                            <h4 class="text-xl font-bold mb-3 text-primary">Digital Transformation</h4>
+                            <p class="text-sm text-slate-400 leading-relaxed">Implementing cutting-edge technology
+                                stacks that integrate perfectly with luxury operations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Why Choose Us -->
+        <section class="py-24 px-6 bg-background-dark border-t border-primary/5">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-20">
+                    <div>
+                        <h2 class="text-4xl font-black mb-8">Why <span class="text-primary">Choose Us</span></h2>
+                        <ul class="space-y-8">
+                            <li class="flex gap-6">
+                                <div
+                                    class="shrink-0 w-12 h-12 rounded-full border border-primary/30 flex items-center justify-center text-primary">
+                                    <span class="material-symbols-outlined normal-case">design_services</span>
+                                </div>
+                                <div>
+                                    <h5 class="text-lg font-bold mb-1">Unmatched Creativity</h5>
+                                    <p class="text-slate-400">Total dedication to bespoke design protocols, ensuring
+                                        your brand stands out in an overcrowded market.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-6">
+                                <div
+                                    class="shrink-0 w-12 h-12 rounded-full border border-primary/30 flex items-center justify-center text-primary">
+                                    <span class="material-symbols-outlined normal-case">verified</span>
+                                </div>
+                                <div>
+                                    <h5 class="text-lg font-bold mb-1">Proven Excellence</h5>
+                                    <p class="text-slate-400">Trusted by hundreds of businesses for high-quality,
+                                        modern, and high-performance digital solutions.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-6">
+                                <div
+                                    class="shrink-0 w-12 h-12 rounded-full border border-primary/30 flex items-center justify-center text-primary">
+                                    <span class="material-symbols-outlined normal-case">all_inclusive</span>
+                                </div>
+                                <div>
+                                    <h5 class="text-lg font-bold mb-1">Total Integration</h5>
+                                    <p class="text-slate-400">One point of contact for a universe of complex
+                                        services—from SEO to mobile apps—ensuring total synergy.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="rounded-2xl overflow-hidden aspect-[3/4]">
+                                <img alt="Service team" class="w-full h-full object-cover"
+                                    data-alt="Professional team collaborating in a sleek conference room"
+                                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800" />
+                            </div>
+                            <div class="rounded-2xl overflow-hidden aspect-square">
+                                <img alt="Creative workspace" class="w-full h-full object-cover"
+                                    data-alt="Modern high-end desk setup with gold accents"
+                                    src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=800" />
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-12">
+                            <div class="rounded-2xl overflow-hidden aspect-square">
+                                <img alt="Leadership" class="w-full h-full object-cover"
+                                    data-alt="A hand adjusting a luxury watch and shirt cuff"
+                                    src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800" />
+                            </div>
+                            <div class="rounded-2xl overflow-hidden aspect-[3/4]">
+                                <img alt="Technology" class="w-full h-full object-cover"
+                                    data-alt="Abstract golden circuitry and data points"
+                                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="py-24 px-6 bg-[#B58863]">
+            <div class="max-w-5xl mx-auto text-center text-[#161616]">
+                <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">Ready to elevate your standards?</h2>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html"
+                        class="bg-[#102C3A] text-white px-10 py-4 rounded-full font-bold hover:bg-opacity-90 transition-all text-sm flex items-center justify-center">
+                        Schedule a Consultation
+                    </a>
+                    <a href="portfolio.html"
+                        class="border-2 border-[#102C3A] text-[#102C3A] px-10 py-4 rounded-full font-bold hover:bg-[#102C3A] hover:text-white transition-all text-sm flex items-center justify-center">
+                        Our Portfolio
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#102C3A]/90 border-t border-[#B58863]/10 py-16 mt-12 px-6 md:px-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div class="max-w-xs">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="flex items-center justify-center size-8 rounded-lg bg-[#B58863]">
+                        <span class="material-symbols-outlined text-[#161616] text-lg normal-case">bolt</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <h2 class="text-sm font-black tracking-widest text-white uppercase italic leading-none">All In
+                            One</h2>
+                        <span class="text-[8px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                    </div>
+                </div>
+                <p class="text-[#A79E9C] text-sm leading-relaxed">
+                    Precision-engineered digital solutions for brands that demand nothing but absolute excellence.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-12">
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Connect</h4>
+                    <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                        <li><a class="hover:text-[#B58863] transition-colors"
+                                href="https://www.facebook.com/profile.php?id=61571233842198"
+                                target="_blank">Facebook</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors"
+                                href="https://www.linkedin.com/in/syed-safil-ab2560342/" target="_blank">LinkedIn</a>
+                        </li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="#">Instagram</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Company</h4>
+                    <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                        <li><a class="hover:text-[#B58863] transition-colors" href="about.html">About Us</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-span-2 lg:col-span-1">
+                    <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Newsletter</h4>
+                    <div class="flex gap-2">
+                        <input
+                            class="bg-[#161616] border-[#B58863]/10 rounded-lg text-sm focus:ring-[#B58863] focus:border-[#B58863] w-full text-white"
+                            placeholder="Email" type="email" />
+                        <button class="bg-[#B58863] text-[#161616] px-4 py-2 rounded-lg font-bold text-sm">Join</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto mt-16 pt-8 border-t border-[#B58863]/10 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-[#A79E9C] text-xs">© 2026 All In One Services. Crafted with precision.</p>
+            <p class="text-[#A79E9C] text-xs">Designed for Excellence • Global Delivery</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Scroll Reveal Animation
+            const elements = document.querySelectorAll('.group, section, .mb-16, h1, p, button, a');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            elements.forEach(el => {
+                if (!el.classList.contains('do-not-reveal')) {
+                    el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                    observer.observe(el);
+                }
+            });
+
+            // Allow navbar to remain visible immediately
+            const navbar = document.querySelector('header');
+            if (navbar) {
+                navbar.classList.remove('opacity-0', 'translate-y-10');
+                navbar.classList.add('do-not-reveal');
+            }
+        });
+    </script>
+</body>
+
+</html>

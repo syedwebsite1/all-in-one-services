@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Article | All In One Services</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        body {
+            opacity: 0;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+        @keyframes fadeInPage {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B58863",
+                        "background-dark": "#102C3A",
+                        "design-dark": "#161616",
+                        "design-beige": "#D3C3B9"
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="data.js"></script>
+</head>
+<body class="bg-[#102C3A] text-slate-100 antialiased font-display">
+    <header class="fixed top-0 z-50 w-full border-b border-[#B58863]/10 bg-[#102C3A]/90 backdrop-blur-lg px-6 lg:px-20 py-4">
+        <div class="mx-auto flex max-w-7xl items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58863] text-[#161616] transition-transform group-hover:scale-110">
+                        <span class="material-symbols-outlined text-2xl normal-case">bolt</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <h2 class="text-xl font-black tracking-widest text-white uppercase italic leading-none">All In One</h2>
+                        <span class="text-[10px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                    </div>
+                </a>
+</div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors" href="index.html">Home</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors" href="services.html">Services</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors" href="about.html">About</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors" href="blog.html">Blog</a>
+                <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors" href="contact.html">Contact</a>
+            </nav>
+            <a href="book.html" class="px-6 py-2.5 bg-[#B58863] text-[#161616] font-bold text-sm rounded-full hover:bg-opacity-90 transition-all">Book Now</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 px-6 max-w-4xl mx-auto">
+        <div id="loading" class="text-center py-20">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-[#B58863] mx-auto"></div>
+        </div>
+
+        <div id="content" class="hidden">
+            <div class="mb-12">
+                <div class="mb-6 inline-flex items-center rounded-full border border-[#B58863]/30 bg-[#B58863]/10 px-4 py-1.5">
+                    <span id="blog-date" class="text-xs font-bold uppercase tracking-widest text-[#B58863]"></span>
+                </div>
+                <h1 id="blog-title" class="text-4xl md:text-6xl font-black text-white mb-8 leading-tight"></h1>
+            </div>
+
+            <div class="rounded-3xl overflow-hidden mb-16 shadow-2xl">
+                <img id="blog-image" src="" alt="" class="w-full h-auto object-cover"/>
+            </div>
+
+            <div id="blog-content" class="prose prose-invert max-w-none text-[#D3C3B9] text-lg leading-relaxed space-y-8 font-light">
+            </div>
+
+            <div class="mt-20 pt-10 border-t border-[#B58863]/10 flex flex-col sm:flex-row items-center justify-between gap-8">
+                <div>
+                    <h4 class="text-white font-bold text-xl mb-2">Ready to grow?</h4>
+                    <p class="text-[#A79E9C]">Let's apply these insights to your business.</p>
+                </div>
+                <a href="book.html" class="px-10 py-4 bg-[#B58863] text-[#161616] font-black rounded-full hover:scale-105 transition-transform uppercase tracking-widest text-sm shadow-lg shadow-[#B58863]/20">
+                    Get Started Now
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#102C3A]/90 border-t border-[#B58863]/10 py-16 px-6 md:px-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div class="max-w-xs">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="flex items-center justify-center size-8 rounded-lg bg-[#B58863]">
+                        <span class="material-symbols-outlined text-[#161616] text-lg normal-case">bolt</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <h2 class="text-sm font-black tracking-widest text-white uppercase italic leading-none">All In One</h2>
+                        <span class="text-[8px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                    </div>
+                </div>
+                <p class="text-[#A79E9C] text-sm leading-relaxed">Precision-engineered digital solutions for brands that demand excellence.</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-12">
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Connect</h4>
+                    <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                        <li><a class="hover:text-[#B58863] transition-colors" href="https://www.facebook.com/profile.php?id=61571233842198" target="_blank">Facebook</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="https://www.linkedin.com/in/syed-safil-ab2560342/" target="_blank">LinkedIn</a></li>
+                        <li><a class="hover:text-[#B58863] transition-colors" href="#">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                const blogId = urlParams.get('blog') || urlParams.get('id');
+
+                if (!window.SITE_DATA) {
+                    console.error('SITE_DATA is not defined!');
+                    return;
+                }
+
+                const blog = SITE_DATA.blogs.find(b => b.id === blogId);
+
+                if (blog) {
+                    document.getElementById('blog-title').textContent = blog.title;
+                    document.getElementById('blog-date').textContent = blog.date;
+                    document.getElementById('blog-image').src = blog.image;
+                    document.getElementById('blog-image').alt = blog.title;
+                    
+                    const contentDiv = document.getElementById('blog-content');
+                    while (contentDiv.firstChild) contentDiv.removeChild(contentDiv.firstChild);
+                    blog.content.split('\n\n').forEach(para => {
+                        const p = document.createElement('p');
+                        p.textContent = para.trim();
+                        contentDiv.appendChild(p);
+                    });
+
+                    document.getElementById('loading').classList.add('hidden');
+                    document.getElementById('content').classList.remove('hidden');
+                } else {
+                    console.warn('Blog not found:', blogId);
+                    window.location.href = 'blog.html';
+                }
+            } catch (err) {
+                console.error('Error rendering blog detail:', err);
+                document.getElementById('loading').innerHTML = `<p class="text-red-400 text-center py-20">Error loading article: ${err.message}</p>`;
+            }
+        });
+    </script>
+</body>
+</html>

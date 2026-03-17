@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>All In One Services | Creative Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            display: inline-block;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            white-space: nowrap;
+            direction: ltr;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B58863",
+                        "background-dark": "#102C3A",
+                        "design-grey": "#3D4D55",
+                        "design-light": "#A79E9C",
+                        "design-beige": "#D3C3B9",
+                        "design-dark": "#161616"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined' !important;
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass-card {
+            background: rgba(182, 139, 99, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(182, 139, 99, 0.1);
+        }
+
+        body {
+            opacity: 0;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes cardFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <script src="data.js"></script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <header
+            class="fixed top-0 z-50 w-full border-b border-[#B58863]/10 bg-[#102C3A]/90 backdrop-blur-lg px-6 lg:px-20 py-4">
+            <div class="mx-auto flex max-w-7xl items-center justify-between">
+                <div class="flex items-center"> <a href="index.html" class="flex items-center gap-3 group">
+                        <div
+                            class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58863] text-[#161616] transition-transform group-hover:scale-110">
+                            <span class="material-symbols-outlined text-2xl">bolt</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <h2 class="text-xl font-black tracking-widest text-white uppercase italic leading-none">All
+                                In One</h2>
+                            <span
+                                class="text-[10px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                        </div>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-10">
+                    <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                        href="index.html">Home</a>
+                    <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                        href="services.html">Services</a>
+                    <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                        href="portfolio.html">Portfolio</a>
+                    <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                        href="about.html">About</a>
+                    <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                        href="blog.html">Blog</a>
+                    <a class="text-sm font-medium text-slate-300 hover:text-[#B58863] transition-colors"
+                        href="contact.html">Contact</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a class="hidden sm:inline-flex px-6 py-2.5 bg-[#B58863] text-[#161616] font-bold text-sm rounded-full hover:bg-opacity-90 transition-all"
+                        href="book.html">
+                        Book Now
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main class="flex-1">
+            <!-- Hero Section -->
+            <section class="relative h-[60vh] w-full overflow-hidden px-4 pt-32 pb-10 lg:px-10">
+                <div
+                    class="relative h-full w-full overflow-hidden rounded-3xl bg-[#102C3A] shadow-2xl flex flex-col items-center justify-center text-center px-6">
+                    <!-- Gradient Overlay -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-[#102C3A] via-[#102C3A] to-[#161616] opacity-90">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(181,136,99,0.1),transparent)]">
+                    </div>
+
+                    <!-- Content Overlay -->
+                    <div class="relative z-20">
+                        <div
+                            class="mb-6 inline-flex items-center rounded-full border border-[#B58863]/30 bg-[#B58863]/10 px-4 py-1.5 backdrop-blur-sm">
+                            <span class="text-xs font-bold uppercase tracking-widest text-[#B58863]">Our
+                                Masterpieces</span>
+                        </div>
+                        <h1
+                            class="max-w-4xl text-5xl font-black leading-[1.1] tracking-tight text-white md:text-7xl mb-6">
+                            Crafting digital <span class="text-[#B58863] italic">excellence</span>.
+                        </h1>
+                        <p class="mt-4 max-w-2xl text-lg font-light leading-relaxed text-[#D3C3B9]">
+                            We blend high-end aesthetics with functional engineering to build brands that define their
+                            industries.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <!-- Filters -->
+            <section class="mx-auto max-w-7xl px-6 lg:px-12 mb-12">
+                <div class="flex flex-wrap items-center gap-4 border-b border-[#B58863]/10 pb-6">
+                    <button class="filter-btn rounded-full bg-[#B58863] px-6 py-2 text-sm font-bold text-[#161616]"
+                        data-filter="all">All Projects</button>
+                    <button
+                        class="filter-btn rounded-full border border-[#B58863]/20 px-6 py-2 text-sm font-medium text-[#A79E9C] hover:border-[#B58863]/50 hover:text-white transition-all"
+                        data-filter="Website Design">Website Design</button>
+                    <button
+                        class="filter-btn rounded-full border border-[#B58863]/20 px-6 py-2 text-sm font-medium text-[#A79E9C] hover:border-[#B58863]/50 hover:text-white transition-all"
+                        data-filter="App Design">App Design</button>
+                    <button
+                        class="filter-btn rounded-full border border-[#B58863]/20 px-6 py-2 text-sm font-medium text-[#A79E9C] hover:border-[#B58863]/50 hover:text-white transition-all"
+                        data-filter="Poster Design">Poster Design</button>
+                    <button
+                        class="filter-btn rounded-full border border-[#B58863]/20 px-6 py-2 text-sm font-medium text-[#A79E9C] hover:border-[#B58863]/50 hover:text-white transition-all"
+                        data-filter="Social Media Design">Social Media Design</button>
+                    <button
+                        class="filter-btn rounded-full border border-[#B58863]/20 px-6 py-2 text-sm font-medium text-[#A79E9C] hover:border-[#B58863]/50 hover:text-white transition-all"
+                        data-filter="Logo Design">Logo Design</button>
+                    <button
+                        class="filter-btn rounded-full border border-[#B58863]/20 px-6 py-2 text-sm font-medium text-[#A79E9C] hover:border-[#B58863]/50 hover:text-white transition-all"
+                        data-filter="Product Advertisement">Product Advertisement</button>
+                </div>
+            </section>
+            <!-- Portfolio Grid -->
+            <section class="mx-auto max-w-7xl px-6 lg:px-12 pb-24">
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2" id="portfolio-grid">
+                    <!-- Projects rendered dynamically here -->
+                </div>
+            </section>
+            <!-- Process Section -->
+            <section class="bg-primary/5 py-24">
+                <div class="mx-auto max-w-7xl px-6 lg:px-12">
+                    <div class="mb-16 text-center">
+                        <h2 class="text-3xl font-black text-white lg:text-5xl">The <span
+                                class="text-primary">Method</span></h2>
+                        <p class="mt-4 text-slate-400">How we turn visions into digital masterpieces</p>
+                    </div>
+                    <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+                        <div class="glass-card flex flex-col gap-4 rounded-2xl p-8 border-[#B58863]/10">
+                            <div class="text-4xl font-black text-[#B58863]/20">01</div>
+                            <h4 class="text-xl font-bold text-white">Discovery</h4>
+                            <p class="text-[#D3C3B9]">Deep dive into your brand, audience, and goals to build a
+                                rock-solid foundation.</p>
+                        </div>
+                        <div class="glass-card flex flex-col gap-4 rounded-2xl p-8 border-[#B58863]/10">
+                            <div class="text-4xl font-black text-[#B58863]/20">02</div>
+                            <h4 class="text-xl font-bold text-white">Execution</h4>
+                            <p class="text-[#D3C3B9]">Iterative design and development with a focus on precision and
+                                high-fidelity details.</p>
+                        </div>
+                        <div class="glass-card flex flex-col gap-4 rounded-2xl p-8 border-[#B58863]/10">
+                            <div class="text-4xl font-black text-[#B58863]/20">03</div>
+                            <h4 class="text-xl font-bold text-white">Evolution</h4>
+                            <p class="text-[#D3C3B9]">Scaling your product beyond launch with data-driven refinements
+                                and growth support.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- CTA Section -->
+            <section class="mx-auto max-w-7xl px-6 py-24 lg:px-12 text-center">
+                <div
+                    class="rounded-3xl bg-gradient-to-br from-primary/20 to-transparent p-12 lg:p-24 border border-primary/10">
+                    <h2 class="text-4xl font-black text-white lg:text-6xl mb-8">Ready to elevate your <span
+                            class="text-primary italic">presence</span>?</h2>
+                    <p class="mx-auto max-w-2xl text-lg text-slate-400 mb-12">
+                        Whether you're a startup or an established enterprise, we have the expertise to bring your
+                        vision to life with world-class design.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="book.html"
+                            class="w-full sm:w-auto flex items-center justify-center rounded-full bg-primary px-10 py-4 text-lg font-bold text-background-dark hover:brightness-110 transition-all uppercase tracking-wider">
+                            Start Journey
+                        </a>
+                        <a href="services.html"
+                            class="w-full sm:w-auto flex items-center justify-center rounded-full border border-primary/30 px-10 py-4 text-lg font-bold text-white hover:bg-primary/10 transition-all uppercase tracking-wider">
+                            View Services
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-[#102C3A]/90 border-t border-[#B58863]/10 py-16 mt-12 px-6 md:px-20">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+                <div class="max-w-xs">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="flex items-center justify-center size-8 rounded-lg bg-[#B58863]">
+                            <span class="material-symbols-outlined text-[#161616] text-lg">bolt</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <h2 class="text-sm font-black tracking-widest text-white uppercase italic leading-none">All
+                                In One</h2>
+                            <span class="text-[8px] font-bold tracking-[0.3em] text-[#B58863] uppercase">Services</span>
+                        </div>
+                    </div>
+                    <p class="text-[#A79E9C] text-sm leading-relaxed">
+                        Precision-engineered digital solutions for brands that demand nothing but absolute excellence.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 lg:grid-cols-3 gap-12">
+                    <div>
+                        <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Connect</h4>
+                        <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                            <li><a class="hover:text-[#B58863] transition-colors"
+                                    href="https://www.facebook.com/profile.php?id=61571233842198"
+                                    target="_blank">Facebook</a></li>
+                            <li><a class="hover:text-[#B58863] transition-colors"
+                                    href="https://www.linkedin.com/in/syed-safil-ab2560342/"
+                                    target="_blank">LinkedIn</a></li>
+                            <li><a class="hover:text-[#B58863] transition-colors" href="#">Instagram</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Company</h4>
+                        <ul class="flex flex-col gap-3 text-[#D3C3B9] text-sm">
+                            <li><a class="hover:text-[#B58863] transition-colors" href="about.html">About Us</a></li>
+                            <li><a class="hover:text-[#B58863] transition-colors" href="#">Careers</a></li>
+                            <li><a class="hover:text-[#B58863] transition-colors" href="#">Privacy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-span-2 lg:col-span-1">
+                        <h4 class="text-white font-bold text-sm mb-6 uppercase tracking-widest">Newsletter</h4>
+                        <div class="flex gap-2">
+                            <input
+                                class="bg-[#161616] border-[#B58863]/10 rounded-lg text-sm focus:ring-[#B58863] focus:border-[#B58863] w-full text-white"
+                                placeholder="Email" type="email" />
+                            <button
+                                class="bg-[#B58863] text-[#161616] px-4 py-2 rounded-lg font-bold text-sm">Join</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="max-w-7xl mx-auto mt-16 pt-8 border-t border-[#B58863]/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-[#A79E9C] text-xs">© 2026 All In One Services. Crafted with precision.</p>
+                <p class="text-[#A79E9C] text-xs">Designed for Excellence • Global Delivery</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('portfolio-grid');
+            const filterBtns = document.querySelectorAll('.filter-btn');
+
+            function renderProjects(filter = 'all') {
+                grid.innerHTML = '';
+                const filtered = filter === 'all'
+                    ? SITE_DATA.projects
+                    : SITE_DATA.projects.filter(p => p.category === filter);
+
+                filtered.forEach((project, index) => {
+                    const card = document.createElement('div');
+                    card.className = "group flex flex-col gap-6 cursor-pointer opacity-0 translate-y-4";
+                    card.style.animation = `cardFadeIn 0.5s ease-out forwards ${index * 0.05}s`;
+                    card.addEventListener('click', () => {
+                        window.location.href = `project-detail.html?project=${project.id}`;
+                    });
+
+                    card.innerHTML = `
+                        <div class="overflow-hidden rounded-3xl bg-[#102C3A]/50 transition-all group-hover:shadow-[0_20px_50px_rgba(182,139,99,0.15)]">
+                            <div class="aspect-[16/10] w-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" style="background-image: url('${project.images[0]}');">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/95 via-background-dark/40 to-transparent p-8 flex flex-col justify-end translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <div class="flex justify-between items-end">
+                        <div>
+                            <p class="text-primary font-bold text-xs uppercase tracking-widest mb-2">${project.category}</p>
+                            <h3 class="text-2xl font-bold text-white group-hover:text-primary transition-colors">${project.title}</h3>
+                        </div>
+                        <span class="material-symbols-outlined text-primary text-3xl opacity-0 group-hover:opacity-100 transition-all transform translate-x-4 group-hover:translate-x-0">arrow_outward</span>
+                    </div>
+                </div>            <p class="text-sm font-semibold uppercase tracking-widest text-primary/60">${project.category}</p>
+                            <p class="text-[#D3C3B9] leading-relaxed">${project.description}</p>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                });
+            }
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-[#B58863]', 'text-[#161616]', 'font-bold');
+                        b.classList.add('border-[#B58863]/20', 'text-[#A79E9C]', 'font-medium');
+                    });
+                    btn.classList.add('bg-[#B58863]', 'text-[#161616]', 'font-bold');
+                    btn.classList.remove('border-[#B58863]/20', 'text-[#A79E9C]', 'font-medium');
+                    renderProjects(btn.dataset.filter);
+                });
+            });
+
+            renderProjects();
+        });
+    </script>
+</body>
+
+</html>
